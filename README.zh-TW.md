@@ -6,11 +6,13 @@
 
 本專案提供兩個小巧的 CLI 工具：
 
-- **`pueue-status`** — 以終端機 UI 監控 Pueue 任務狀態。
+- **`pueue-status`** — 以終端機 UI 監控 Pueue 任務狀態。基於 [Textual](https://github.com/Textualize/textual) 開發。
 - **`pueue-notify`** — 在 Pueue 任務完成時觸發的 Callback，可將事件轉發至可插拔的消費者：
   - [Gotify](https://gotify.net/)
   - JSONL file
   - Windows toast
+
+![screenshot.pueue-status.png](./docs/screenshot.pueue-status.png)
 
 ## 系統需求
 

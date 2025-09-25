@@ -6,11 +6,13 @@ A TUI status viewer and a modular, and a callback-based notification tool for **
 
 This repository provides two small CLI tools:
 
-- **`pueue-status`** — a terminal UI for monitoring Pueue task status.
+- **`pueue-status`** — a terminal UI for monitoring Pueue task status, built with [Textual](https://github.com/Textualize/textual).
 - **`pueue-notify`** — a callback triggered by Pueue when tasks finish; it can forward events to pluggable consumers:
   - [Gotify](https://gotify.net/)
   - JSONL file
   - Windows toast
+
+![screenshot.pueue-status.png](./docs/screenshot.pueue-status.png)
 
 ## Requirements
 
