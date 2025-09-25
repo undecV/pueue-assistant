@@ -1,0 +1,29 @@
+[project]
+name = "pueue-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.2.1",
+    "click-default-group>=1.2.4",
+    "gotify>=0.6.0",
+    "omegaconf>=2.3.0",
+    "python-dotenv>=1.1.1",
+    "rich>=14.1.0",
+    "textual>=5.3.0",
+    "types-click-default-group>=1.2.0.20250513",
+    "winotify>=1.1.0",
+]
+
+[project.scripts]
+pueue-status = "pueue_assistant.pueue_status:cli.main"
+pueue-notify = "pueue_assistant.pueue_notify:cli.main"
+
+[dependency-groups]
+dev = [
+    "nox>=2025.5.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["pueue_assistant*"]
